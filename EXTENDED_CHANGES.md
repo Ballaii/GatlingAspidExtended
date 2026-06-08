@@ -14,6 +14,10 @@ This repository is an extended build of [@jngo102](https://github.com/jngo102)'s
 - `ITogglableMod.Unload()` hook cleanup
 - Screenshot and packaged install zip under `screenshots/` and `dist/`
 
+## Fixed
+
+- Repackaged as a replacement `Gatling Aspid` mod folder instead of a side-by-side custom folder, matching the original ModLinks entry.
+
 ## Notes
 
 Crystal Shots and Grenades rely on preloaded game objects, so changing those settings in-game may require a restart or area reload before the new projectile type appears.

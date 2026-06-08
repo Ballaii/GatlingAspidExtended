@@ -16,8 +16,8 @@
 		<Product>GatlingAspid Extended</Product>
 		<Description>Gatling Aspid mod with in-game settings menu</Description>
 		<Copyright>Copyright © jngo102 2022</Copyright>
-		<AssemblyVersion>1.1.0.0</AssemblyVersion>
-		<FileVersion>1.1.0.0</FileVersion>
+		<AssemblyVersion>1.1.1.0</AssemblyVersion>
+		<FileVersion>1.1.1.0</FileVersion>
 		<OutputPath>bin\$(Configuration)\</OutputPath>
 		<LangVersion>latest</LangVersion>
 	</PropertyGroup>
@@ -26,8 +26,8 @@
 		<MakeDir Directories="$(ExportDir)" />
 		<MakeDir Directories="$(ExportDir)/zip" />
 		<Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ExportDir)" />
-		<Copy Condition="'$(DocumentationFile)' != ''" SourceFiles="ReadMe.md;$(TargetPath);$(TargetDir)/$(TargetName).pdb;$(TargetDir)/$(TargetName).xml" DestinationFolder="$(ExportDir)/zip" />
-		<Copy Condition="'$(DocumentationFile)' == ''" SourceFiles="ReadMe.md;$(TargetPath);$(TargetDir)/$(TargetName).pdb" DestinationFolder="$(ExportDir)/zip/" />
+		<Copy Condition="'$(DocumentationFile)' != ''" SourceFiles="ReadMe.md;EXTENDED_CHANGES.md;LICENSE;$(TargetPath);$(TargetDir)/$(TargetName).pdb;$(TargetDir)/$(TargetName).xml" DestinationFolder="$(ExportDir)/zip" />
+		<Copy Condition="'$(DocumentationFile)' == ''" SourceFiles="ReadMe.md;EXTENDED_CHANGES.md;LICENSE;$(TargetPath);$(TargetDir)/$(TargetName).pdb" DestinationFolder="$(ExportDir)/zip/" />
 		<ZipDirectory SourceDirectory="$(ExportDir)/zip" DestinationFile="$(ExportDir)/$(TargetName).zip" />
 		<RemoveDir Directories="$(ExportDir)/zip" />
 	</Target>

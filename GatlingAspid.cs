@@ -28,7 +28,7 @@ namespace GatlingAspid
 
         internal static GatlingAspid Instance;
 
-        public override string GetVersion() => "1.1.0.0";
+        public override string GetVersion() => "1.1.1.0";
 
         public GatlingAspid() : base("Gatling Aspid") { }
 

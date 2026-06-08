@@ -1,6 +1,6 @@
-# Gatling Aspid Extended
+# Gatling Aspid
 
-Extended build of [GatlingAspid](https://github.com/jngo102/GatlingAspid), originally created by [@jngo102](https://github.com/jngo102).
+Extended replacement build of [GatlingAspid](https://github.com/jngo102/GatlingAspid), originally created by [@jngo102](https://github.com/jngo102).
 
 This Hollow Knight mod makes primal aspids wield miniguns. This extended version keeps the original mod behavior and adds an in-game mod menu so the main settings can be changed without manually editing the global settings JSON.
 
@@ -22,7 +22,7 @@ This Hollow Knight mod makes primal aspids wield miniguns. This extended version
 Download or extract the packed mod from:
 
 ```text
-dist/GatlingAspidExtended-v1.1.0.0.zip
+dist/GatlingAspid-v1.1.1.0.zip
 ```
 
 Then place the contained `Gatling Aspid` folder into:
